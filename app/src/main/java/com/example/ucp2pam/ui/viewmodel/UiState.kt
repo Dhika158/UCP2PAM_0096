@@ -1,4 +1,4 @@
-package com.example.ucp2pam.ui.theme.viewmodel
+package com.example.ucp2pam.ui.viewmodel
 
 sealed interface UiState<out T> {
     data object Idle : UiState<Nothing>
