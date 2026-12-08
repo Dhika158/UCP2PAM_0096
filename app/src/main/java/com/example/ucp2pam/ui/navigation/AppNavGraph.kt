@@ -7,13 +7,13 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.example.ternakku.TernakApp
-import com.example.ternakku.ui.screens.HewanFormScreen
-import com.example.ternakku.ui.screens.HewanListScreen
-import com.example.ternakku.ui.screens.LoginScreen
-import com.example.ternakku.ui.screens.RegisterScreen
-import com.example.ternakku.ui.viewmodel.AuthViewModel
-import com.example.ternakku.ui.viewmodel.HewanViewModel
+import com.example.ucp2pam.TernakApp
+import com.example.ucp2pam.ui.screens.HewanFormScreen
+import com.example.ucp2pam.ui.screens.HewanListScreen
+import com.example.ucp2pam.ui.screens.LoginScreen
+import com.example.ucp2pam.ui.screens.RegisterScreen
+import com.example.ucp2pam.ui.viewmodel.AuthViewModel
+import com.example.ucp2pam.ui.viewmodel.HewanViewModel
 
 object Routes {
     const val LOGIN = "login"
