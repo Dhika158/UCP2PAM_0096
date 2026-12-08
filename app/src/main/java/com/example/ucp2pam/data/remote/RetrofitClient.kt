@@ -1,6 +1,6 @@
 package com.example.ucp2pam.data.remote
 
-import com.example.ternakku.data.local.TokenManager
+import com.example.ucp2pam.data.local.TokenManager
 import okhttp3.Interceptor
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
