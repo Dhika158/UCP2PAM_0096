@@ -1,11 +1,9 @@
 package com.example.ucp2pam.data.repository
 
-package com.example.ternakku.data.repository
-
-import com.example.ternakku.data.local.TokenManager
-import com.example.ternakku.data.remote.ApiService
-import com.example.ternakku.data.remote.LoginRequest
-import com.example.ternakku.data.remote.RegisterRequest
+import com.example.ucp2pam.data.local.TokenManager
+import com.example.ucp2pam.data.remote.ApiService
+import com.example.ucp2pam.data.remote.LoginRequest
+import com.example.ucp2pam.data.remote.RegisterRequest
 
 class AuthRepository(private val api: ApiService, private val tokens: TokenManager) {
 
