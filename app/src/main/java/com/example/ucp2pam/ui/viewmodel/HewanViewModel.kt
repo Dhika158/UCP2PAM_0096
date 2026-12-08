@@ -2,9 +2,9 @@ package com.example.ucp2pam.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.ternakku.data.remote.Hewan
-import com.example.ternakku.data.remote.HewanRequest
-import com.example.ternakku.data.repository.HewanRepository
+import com.example.ucp2pam.data.remote.Hewan
+import com.example.ucp2pam.data.remote.HewanRequest
+import com.example.ucp2pam.data.repository.HewanRepository
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.launch
 
