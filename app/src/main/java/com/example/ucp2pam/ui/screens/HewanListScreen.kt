@@ -14,9 +14,9 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.example.ternakku.data.remote.Hewan
-import com.example.ternakku.ui.viewmodel.HewanViewModel
-import com.example.ternakku.ui.viewmodel.UiState
+import com.example.ucp2pam.data.remote.Hewan
+import com.example.ucp2pam.ui.viewmodel.HewanViewModel
+import com.example.ucp2pam.ui.viewmodel.UiState
 import java.text.NumberFormat
 import java.util.Locale
 
@@ -54,14 +54,17 @@ fun HewanListScreen(
     ) { padding ->
         Column(Modifier.padding(padding).fillMaxSize()) {
             OutlinedTextField(
-                value = query, onValueChange = vm::onQueryChange,
+                value = query,
+                onValueChange = vm::onQueryChange,
                 placeholder = { Text("Cari nama / jenis / status") },
-                leadingIcon = { Icon(Icons.Default.Search, null) },
-                trailingIcon = {
-                    if (query.isNotEmpty()) IconButton(onClick = { vm.onQueryChange("") }) {
-                        Icon(Icons.Default.Close, "Hapus pencarian")
+                leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
+                trailingIcon = if (query.isNotEmpty()) {
+                    {
+                        IconButton(onClick = { vm.onQueryChange("") }) {
+                            Icon(Icons.Default.Close, contentDescription = "Hapus pencarian")
+                        }
                     }
-                },
+                } else null,
                 singleLine = true,
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
             )
@@ -118,7 +121,7 @@ private fun HewanItem(h: Hewan, onClick: () -> Unit, onDelete: () -> Unit) {
                 )
                 h.tanggalLahir?.let { Text("Lahir: $it", style = MaterialTheme.typography.bodySmall) }
             }
-            IconButton(onClick = onDelete) { Icon(Icons.Default.Delete, "Hapus") }
+            IconButton(onClick = onDelete) { Icon(Icons.Default.Delete, contentDescription = "Hapus") }
         }
     }
 }
