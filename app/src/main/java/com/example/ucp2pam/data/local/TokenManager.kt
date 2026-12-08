@@ -1,4 +1,4 @@
-package com.example.ucp2pam.data.remote.local
+package com.example.ucp2pam.data.local
 
 import android.content.Context
 import kotlinx.coroutines.flow.MutableStateFlow
