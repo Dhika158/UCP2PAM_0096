@@ -12,10 +12,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.text.KeyboardOptions
-import com.example.ternakku.data.remote.Hewan
-import com.example.ternakku.data.remote.HewanRequest
-import com.example.ternakku.ui.viewmodel.HewanViewModel
-import com.example.ternakku.ui.viewmodel.UiState
+import com.example.ucp2pam.data.remote.Hewan
+import com.example.ucp2pam.data.remote.HewanRequest
+import com.example.ucp2pam.ui.viewmodel.HewanViewModel
+import com.example.ucp2pam.ui.viewmodel.UiState
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
