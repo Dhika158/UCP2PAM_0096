@@ -1,8 +1,8 @@
 package com.example.ucp2pam.data.repository
 
-import com.example.ternakku.data.remote.ApiService
-import com.example.ternakku.data.remote.Hewan
-import com.example.ternakku.data.remote.HewanRequest
+import com.example.ucp2pam.data.remote.ApiService
+import com.example.ucp2pam.data.remote.Hewan
+import com.example.ucp2pam.data.remote.HewanRequest
 
 class HewanRepository(private val api: ApiService) {
     suspend fun getAll(): Result<List<Hewan>> = safeCall { api.getHewan().data }
