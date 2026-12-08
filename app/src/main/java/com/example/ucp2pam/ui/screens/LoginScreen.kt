@@ -7,8 +7,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
-import com.example.ternakku.ui.viewmodel.AuthViewModel
-import com.example.ternakku.ui.viewmodel.UiState
+import com.example.ucp2pam.ui.viewmodel.AuthViewModel
+import com.example.ucp2pam.ui.viewmodel.UiState
 
 @Composable
 fun LoginScreen(vm: AuthViewModel, onGoRegister: () -> Unit) {
