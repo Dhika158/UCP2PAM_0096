@@ -2,8 +2,8 @@ package com.example.ucp2pam.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
-import com.example.ternakku.data.repository.AuthRepository
-import com.example.ternakku.data.repository.HewanRepository
+import com.example.ucp2pam.data.repository.AuthRepository
+import com.example.ucp2pam.data.repository.HewanRepository
 
 class ViewModelFactory(
     private val authRepo: AuthRepository,
